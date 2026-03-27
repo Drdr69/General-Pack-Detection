@@ -1,0 +1,12 @@
+ultralytics
+streamlit
+opencv-python-headless
+transformers
+torch
+torchvision
+pillow
+pyyaml
+gdown
+scikit-image
+numpy
+pandas

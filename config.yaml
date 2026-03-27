@@ -1,0 +1,17 @@
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  dataset_dir: data/datasets/pants_bags
+  gdrive_link: "" # Set your Google Drive link here if needed
+  local_path: "" # Set your local path here if needed
+labeling:
+  confidence_threshold: 0.1
+  prompt: "a pack of pampers"
+training:
+  epochs: 50
+  img_size: 640
+  batch_size: 16
+  model_name: yolov8n-seg.pt
+  best_model_path: models/best.pt
+inference:
+  mm_per_pixel: 1.0 # CALIBRATE THIS: how many millimeters per pixel at the conveyor belt surface
